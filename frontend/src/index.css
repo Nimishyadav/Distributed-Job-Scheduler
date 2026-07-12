@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-ink-950 text-ink-100 font-sans;
+    background-image: radial-gradient(circle at 20% 0%, rgba(63, 185, 132, 0.06), transparent 40%),
+      radial-gradient(circle at 90% 10%, rgba(124, 156, 240, 0.05), transparent 35%);
+    background-attachment: fixed;
+  }
+  ::selection {
+    @apply bg-signal-running/30;
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-ink-600 rounded-full;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply bg-ink-900/80 border border-ink-700 rounded-xl shadow-panel backdrop-blur;
+  }
+  .input {
+    @apply w-full bg-ink-800 border border-ink-600 rounded-lg px-3 py-2 text-sm text-ink-100
+      placeholder:text-ink-400 focus:outline-none focus:ring-2 focus:ring-signal-running/40 focus:border-signal-running/60
+      transition-colors;
+  }
+  .label {
+    @apply text-xs font-medium uppercase tracking-wider text-ink-400 mb-1.5 block;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium
+      transition-colors disabled:opacity-40 disabled:pointer-events-none;
+  }
+  .btn-primary {
+    @apply btn bg-signal-running text-ink-950 hover:bg-amber-500;
+  }
+  .btn-ghost {
+    @apply btn bg-transparent text-ink-300 hover:bg-ink-700 hover:text-ink-100;
+  }
+  .btn-danger {
+    @apply btn bg-transparent text-signal-failed hover:bg-signal-failed/10;
+  }
+}
