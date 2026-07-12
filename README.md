@@ -178,5 +178,5 @@ calculation, exponential backoff).
   capturing stdout/stderr and failing on non-zero exit.
 
   <img width="1917" height="1017" alt="Screenshot 2026-07-12 230429" src="https://github.com/user-attachments/assets/971c41de-f095-4c3f-a43d-669a76e55caf" />
-  <img width="1917" height="1057" alt="Screenshot 2026-07-12 230634" src="https://github.com/user-attachments/assets/0514752c-03d8-46f2-97dc-43672efa08c9" />
+  
 
